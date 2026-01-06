@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Fernando Martin Gordillo",
-    "label": "Analista de compras / Administrativo contable",
+    "label": "Analista administrativo con orientación tecnológica",
     "image": "/me.webp",
     "email": "fernando.martin.gordillo@outlook.com",
     "phone": "+54 91167408147",
     "url": "",
-    "summary": "Administrativo...",
+    "summary": "Técnico Universitario en Programación con sólida experiencia en áreas administrativas, comerciales y de soporte técnico. Capacidad para desempeñarse tanto en roles administrativos (gestión, análisis, control y atención al cliente) como en posiciones técnicas, desarrollando y manteniendo soluciones de software orientadas a la optimización de procesos y sistemas. Perfil versátil, analítico y con rápida adaptación a distintos entornos de trabajo.",
     "location": {
       "address": "",
       "postalCode": "1646",
@@ -29,7 +29,9 @@
       "url": "http://bioscomputacion.com.ar/",
       "startDate": "2025-05-01",
       "endDate": null,
-      "summary": ["Analista de precios y gestión de productos, responsable de la evaluación de precios y la incorporación de nuevos productos al catálogo. Control de entradas y salidas de mercadería, seguimiento y administración de stock. Atención al cliente, brindando soporte y resolución de consultas."],
+      "summary": [
+        "Analista de precios y gestión de productos, responsable de la evaluación de precios y la incorporación de nuevos productos al catálogo. Control de entradas y salidas de mercadería, seguimiento y administración de stock. Atención al cliente, brindando soporte y resolución de consultas, con uso intensivo de herramientas digitales y sistemas de gestión."
+      ],
       "highlights": [
         ""
       ]
@@ -40,7 +42,9 @@
       "url": "http://www.request.com.ar/",
       "startDate": "2020-01-01",
       "endDate": "2023-12-31",
-      "summary": ["Desarrollo a medida del cliente sobre plataforma web Esker, utilizando SDK interna, con integraciones con SAP. Soporte técnico y atención al cliente a países de LATAM, Asia y Norteamerica."],
+      "summary": [
+        "Desarrollo de soluciones web a medida sobre la plataforma Esker, utilizando SDK interna e integraciones con SAP. Soporte técnico y atención al cliente para usuarios de LATAM, Asia y Norteamérica, participando en análisis de requerimientos y resolución de incidencias."
+      ],
       "highlights": [
         ""
       ]
@@ -51,7 +55,11 @@
       "url": "https://www.tiarc.com.ar/",
       "startDate": "2012-07-01",
       "endDate": "2019-12-31",
-      "summary": ["Compras: Encargado de análisis, administración y gestión de compras productivas de la empresa, manteniendo la continuidad del abastecimiento según las políticas de la misma, rotación, seguimiento de promociones, seguimiento de objetivos de ventas por rubros y vendedores.", "Facturación: Bajada y control de pedidos, consolidados, facturas y hojas de ruta. Control de stock, ajustes, diferencias.", "Soporte: Configuración de usuarios y permisos del sistema de gestión América."],
+      "summary": [
+        "Compras: Análisis, administración y gestión de compras productivas, asegurando continuidad de abastecimiento, seguimiento de rotación, promociones y objetivos de ventas por rubros y vendedores.",
+        "Facturación: Control de pedidos, consolidados, facturación y hojas de ruta. Gestión de stock, ajustes y resolución de diferencias.",
+        "Soporte: Configuración de usuarios y permisos del sistema de gestión América, brindando soporte interno."
+      ],
       "highlights": [
         ""
       ]
@@ -62,203 +70,189 @@
       "url": "https://www.galantedantonio.com/",
       "startDate": "2008-04-01",
       "endDate": "2012-02-01",
-      "summary": ["Asistencia gerencial, seguimiento e informes de patentamientos diarios, conciliación de Ctas Ctes, asientos, confección y manejo de planillas Excel para controles varios como: cumplimiento de objetivos de vendedores por sucursal y tipo. Seguimiento diario de ventas de accesorios por facturistas."],
+      "summary": [
+        "Asistencia gerencial, elaboración de informes de patentamientos diarios, conciliación de cuentas corrientes y registraciones contables. Desarrollo y mantenimiento de planillas Excel para control de objetivos comerciales y seguimiento de ventas por sucursal y facturistas."
+      ],
       "highlights": [
         ""
       ]
     }
   ],
-  "volunteer": [{
-    "organization": "UTN FRGP",
-    "position": "Software Developer",
-    "url": "https://www.frgp.utn.edu.ar/",
-    "startDate": "2019-06-01",
-    "endDate": "2019-11-01",
-    "summary": "Desarrollo de una app para una competición en TUAPP.org. Tecnologías/herramientas: Java, Android Studio, node, Firebase, Figma, Notion, Canvas",
-    "highlights": [
-      "Clasificados a la final realizada en México"
-    ]
-  },
-  {
-    "organization": "Tiarc S.R.L",
-    "position": "Software Developer",
-    "url": "https://www.tiarc.com.ar/",
-    "startDate": "2019-02-01",
-    "endDate": "2019-08-31",
-    "summary": "Desarrollo de una app para el control y registro de todo el personal de la empresa. Tecnologías/herramientas: C#, .NET, stored procedures, SQL",
-    "highlights": [
-      ""
-    ]
-  }
-],
-  "education": [{
-    "institution": "UTN FRGP",
-    "url": "https://www.frgp.utn.edu.ar/",
-    "area": "Tecnicatura Universitaria en Programación (Egresado)",
-    "studyType": "",
-    "startDate": "2017-01-01",
-    "endDate": "2019-01-01",
-    "score": "8.85",
-    "courses": [
-      ""
-    ]
-  },
-  {
-    "institution": "Facultad de Ciencias Económicas UBA",
-    "url": "https://www.capacitarte.org/",
-    "area": "Excel avanzado",
-    "studyType": "",
-    "startDate": "2016-07-01",
-    "endDate": "2016-07-01",
-    "score": "8.85",
-    "courses": [
-      ""
-    ]
-  }],
-  "awards": [{
-    "title": "Award",
-    "date": "2014-11-01",
-    "awarder": "Company",
-    "summary": "There is no spoon."
-  }],
-  "certificates": [{
-    "name": "Analista Junior GeneXus 16",
-    "date": "2019-09-01",
-    "issuer": "GeneXus training",
-    "url": "https://training.genexus.com/es/"
-  }],
-  "publications": [{
-    "name": "Publication",
-    "publisher": "Company",
-    "releaseDate": "2014-10-01",
-    "url": "https://publication.com",
-    "summary": "Description…"
-  }],
+  "volunteer": [
+    {
+      "organization": "UTN FRGP",
+      "position": "Software Developer",
+      "url": "https://www.frgp.utn.edu.ar/",
+      "startDate": "2019-06-01",
+      "endDate": "2019-11-01",
+      "summary": "Desarrollo de una app para una competición en TUAPP.org. Tecnologías/herramientas: Java, Android Studio, node, Firebase, Figma, Notion, Canvas",
+      "highlights": [
+        "Clasificados a la final realizada en México"
+      ]
+    },
+    {
+      "organization": "Tiarc S.R.L",
+      "position": "Software Developer",
+      "url": "https://www.tiarc.com.ar/",
+      "startDate": "2019-02-01",
+      "endDate": "2019-08-31",
+      "summary": "Desarrollo de una app para el control y registro de todo el personal de la empresa. Tecnologías/herramientas: C#, .NET, stored procedures, SQL",
+      "highlights": [
+        ""
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "UTN FRGP",
+      "url": "https://www.frgp.utn.edu.ar/",
+      "area": "Tecnicatura Universitaria en Programación (Egresado)",
+      "studyType": "",
+      "startDate": "2017-01-01",
+      "endDate": "2019-01-01",
+      "score": "8.85",
+      "courses": [
+        ""
+      ]
+    },
+    {
+      "institution": "Facultad de Ciencias Económicas UBA",
+      "url": "https://www.capacitarte.org/",
+      "area": "Excel avanzado",
+      "studyType": "",
+      "startDate": "2016-07-01",
+      "endDate": "2016-07-01",
+      "score": "8.85",
+      "courses": [
+        ""
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "title": "Award",
+      "date": "2014-11-01",
+      "awarder": "Company",
+      "summary": "There is no spoon."
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Analista Junior GeneXus 16",
+      "date": "2019-09-01",
+      "issuer": "GeneXus training",
+      "url": "https://training.genexus.com/es/"
+    }
+  ],
+  "publications": [
+    {
+      "name": "Publication",
+      "publisher": "Company",
+      "releaseDate": "2014-10-01",
+      "url": "https://publication.com",
+      "summary": "Description…"
+    }
+  ],
   "skills": [
-    {
-      "name": "HTML",
-      "level": "Master",
-      "keywords": [
-        "Desarrollo Web", "Frontend"
-      ]
-    },
-    {
-      "name": "CSS",
-      "level": "Master",
-      "keywords": [
-        "Desarrollo Web", "Frontend", "Diseño Responsive"
-      ]
-    },
-    {
-      "name": "JavaScript",
-      "level": "Master",
-      "keywords": [
-        "Desarrollo Web", "Frontend", "Backend", "Fullstack"
-      ]
-    },
-    {
-      "name": "Tailwind",
+        {
+      "name": "Gestión Administrativa y Comercial",
       "level": "Avanzado",
       "keywords": [
-        "Desarrollo Web", "Frontend", "CSS Framework", "Diseño Responsive"
+        "Análisis de precios",
+        "Gestión de productos",
+        "Control de stock",
+        "Compras y abastecimiento",
+        "Facturación",
+        "Gestión de inventarios"
       ]
     },
     {
-      "name": "TypeScript",
+      "name": "Análisis y Control",
       "level": "Avanzado",
       "keywords": [
-        "Desarrollo Web", "Frontend", "Backend", "JavaScript Superset"
+        "Análisis de datos",
+        "Seguimiento de objetivos",
+        "Reportes de gestión",
+        "Optimización de procesos",
+        "Control operativo"
       ]
     },
     {
-      "name": "Node",
+      "name": "Herramientas y Sistemas",
       "level": "Avanzado",
       "keywords": [
-        "Desarrollo Web", "Backend", "JavaScript", "Servidor"
+        "Excel avanzado",
+        "Sistemas de gestión",
+        "SAP (integraciones)",
+        "Esker",
+        "Herramientas administrativas"
       ]
     },
     {
-      "name": "Express",
+      "name": "Soporte y Atención al Cliente",
+      "level": "Avanzado",
+      "keywords": [
+        "Soporte técnico",
+        "Atención al cliente",
+        "Resolución de incidencias",
+        "Soporte a usuarios",
+        "Comunicación con clientes"
+      ]
+    },
+    {
+      "name": "Desarrollo Web",
+      "level": "Avanzado",
+      "keywords": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Astro",
+        "Tailwind"
+      ]
+    },
+    {
+      "name": "Backend y Bases de Datos",
+      "level": "Avanzado",
+      "keywords": [
+        "Node.js",
+        "Express",
+        "SQL",
+        "MongoDB",
+        "Stored Procedures",
+        "Integraciones de sistemas"
+      ]
+    },
+    {
+      "name": "Programación .NET",
       "level": "Intermedio",
       "keywords": [
-        "Desarrollo Web", "Backend", "JavaScript", "Servidor"
+        "C#",
+        ".NET",
+        "Aplicaciones de gestión",
+        "Automatización de procesos"
       ]
     },
     {
-      "name": "SQL",
+      "name": "Control de versiones",
       "level": "Avanzado",
       "keywords": [
-        "Bases de Datos", "SQL", "Almacenamiento de Datos", "Backend"
+        "Git",
+        "GitHub",
+        "Trabajo colaborativo",
+        "Control de código fuente"
       ]
     },
     {
-      "name": "MongoDB",
-      "level": "Avanzado",
-      "keywords": [
-        "Bases de Datos", "noSQL", "Almacenamiento de Datos", "Backend"
-      ]
-    },
-    {
-      "name": "Git",
-      "level": "Avanzado",
-      "keywords": [
-        "Control de Versiones", "Colaboración", "Código Fuente"
-      ]
-    },
-    {
-      "name": "GitHub",
-      "level": "Avanzado",
-      "keywords": [
-        "Control de Versiones", "Colaboración", "Código Fuente", "Git"
-      ]
-    },
-    {
-      "name": "Next.js",
-      "level": "Avanzado",
-      "keywords": [
-        "Desarrollo Web", "Frontend", "React Framework", "SSR", "Static Generation"
-      ]
-    },
-    {
-      "name": "React",
-      "level": "Avanzado",
-      "keywords": [
-        "Desarrollo Web", "Frontend", "JavaScript Library", "UI"
-      ]
-    },
-    {
-      "name": "Csharp",
+      "name": "Desarrollo Mobile",
       "level": "Intermedio",
       "keywords": [
-        "Desarrollo Web", "Frontend", "Backend", "Fullstack"
-      ]
-    },
-    {
-      "name": "Astro",
-      "level": "Avanzado",
-      "keywords": [
-        "Desarrollo Web", "Frontend", "SSR", "Static Generation"
-      ]
-    },
-    {
-      "name": "Android",
-      "level": "Intermedio",
-      "keywords": [
-        "Desarrollo Mobile", "Android"
-      ]
-    },
-    {
-      "name": "Xcode",
-      "level": "Intermedio",
-      "keywords": [
-        "Desarrollo Mobile", "iOS"
-      ]
-    },
-    {
-      "name": "Swift",
-      "level": "Intermedio",
-      "keywords": [
-        "Desarrollo Mobile", "iOS"
+        "Android",
+        "Java",
+        "Swift",
+        "Xcode"
       ]
     }
   ],
@@ -270,17 +264,21 @@
       "fluency": "Advanced"
     }
   ],
-  "interests": [{
-    "name": "Wildlife",
-    "keywords": [
-      "Ferrets",
-      "Unicorns"
-    ]
-  }],
-  "references": [{
-    "name": "Jane Doe",
-    "reference": "Reference…"
-  }],
+  "interests": [
+    {
+      "name": "Wildlife",
+      "keywords": [
+        "Ferrets",
+        "Unicorns"
+      ]
+    }
+  ],
+  "references": [
+    {
+      "name": "Jane Doe",
+      "reference": "Reference…"
+    }
+  ],
   "projects": [
     {
       "name": "",

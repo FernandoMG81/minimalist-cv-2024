@@ -22,4 +22,5 @@ export { default as LinkedIn } from './LinkedIn.astro';
 export { default as Mail } from './Mail.astro';
 export { default as Phone } from './Phone.astro'
 export { default as WorldMap } from './WorldMap.astro'
+export { default as Java } from './java.astro'
 

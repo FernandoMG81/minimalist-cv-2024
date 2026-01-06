@@ -1,6 +1,5 @@
 ---
-import Section from "../Section.astro"
-
+import Section from "../Section.astro";
 
 import {
   HTML,
@@ -20,10 +19,11 @@ import {
   Swift,
   Csharp,
   Express,
-  MongoDB
-} from "@/icons"
+  MongoDB,
+  Java,
+} from "@/icons";
 
-import { skills } from "@cv"
+import { skills } from "@cv";
 
 const SKILLS_ICONS: Record<string, any> = {
   HTML,
@@ -43,23 +43,43 @@ const SKILLS_ICONS: Record<string, any> = {
   Swift,
   Csharp,
   Express,
-  MongoDB
-}
+  MongoDB,
+  Java,
+};
 ---
 
 <Section title="Habilidades">
-  <ul>
+  <ul class="skills">
     {
-      skills.map(({ name }) => {
-        const iconName = name === "Next.js" ? "Next" : name === "Astro" ? "AstroIcon" : name
-        const Icon = SKILLS_ICONS[iconName]
-        const lName = name === 'Csharp' ? 'C#' : name
-
+      skills.map(({ name, keywords }) => {
         return (
-          <li>
-            {Icon && <Icon />} <span>{lName}</span>
+          <li class="skill">
+            <span class="skill-name">{name}</span>
+
+            <ul class="keywords">
+              {keywords.map((keyword) => {
+                const iconName =
+                  keyword === "Next.js"
+                    ? "Next"
+                    : keyword === "Astro"
+                      ? "AstroIcon"
+                      : keyword === "Node.js"
+                        ? "Node"
+                        : keyword;
+
+                const Icon = SKILLS_ICONS[iconName];
+                const label = keyword === "Csharp" ? "C#" : keyword;
+
+                return (
+                  <li class="keyword">
+                    {Icon && <Icon />}
+                    <span>{label}</span>
+                  </li>
+                );
+              })}
+            </ul>
           </li>
-        )
+        );
       })
     }
   </ul>
@@ -82,5 +102,36 @@ const SKILLS_ICONS: Record<string, any> = {
     font-weight: 500;
     gap: 4px;
     padding: 0.2rem 0.6rem;
+  }
+  .skill {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 0.7rem;
+  }
+
+  .skill-name {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #222;
+  }
+
+  .keywords {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1px;
+    margin-top: 0.3rem;
+  }
+
+  .keyword {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 0.25rem 0.6rem;
+    font-size: 0.7rem;
+    background: #f0f0f0;
+    border-radius: 6px;
+    color: #111;
+    line-height: 1;
   }
 </style>
