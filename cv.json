@@ -24,6 +24,17 @@
   },
   "work": [
     {
+      "name": "Bios Computación",
+      "position": "Administrativo y Técnico",
+      "url": "http://bioscomputacion.com.ar/",
+      "startDate": "2025-05-01",
+      "endDate": null,
+      "summary": ["Analista de precios y gestión de productos, responsable de la evaluación de precios y la incorporación de nuevos productos al catálogo. Control de entradas y salidas de mercadería, seguimiento y administración de stock. Atención al cliente, brindando soporte y resolución de consultas."],
+      "highlights": [
+        ""
+      ]
+    },
+    {
       "name": "Request Information Technology",
       "position": "JavaScript software developer SR",
       "url": "http://www.request.com.ar/",
@@ -255,7 +266,7 @@
     {
       "language": "Inglés",
       "institution": "Universidad nacional de Quilmes",
-      "comment": "INGLÉS TALLER DE LENGUA, COMUNICACIÓN Y CULTURA (Cursando)",
+      "comment": "INGLÉS TALLER DE LENGUA, COMUNICACIÓN Y CULTURA",
       "fluency": "Advanced"
     }
   ],

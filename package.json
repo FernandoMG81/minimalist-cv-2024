@@ -1,5 +1,5 @@
 {
-  "name": "minimalist-cv-2024",
+  "name": "minimalist-cv-2026",
   "type": "module",
   "version": "0.0.1",
   "scripts": {
@@ -10,9 +10,9 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/check": "^0.5.2",
-    "astro": "4.3.2",
+    "@astrojs/check": "^0.9.6",
+    "astro": "5.16.6",
     "ninja-keys": "1.2.2",
-    "typescript": "^5.3.3"
+    "typescript": "^5.9.3"
   }
 }
