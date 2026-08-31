@@ -28,12 +28,12 @@
       "position": "Administrativo y Técnico",
       "url": "http://bioscomputacion.com.ar/",
       "startDate": "2025-05-01",
-      "endDate": null,
+      "endDate": "2026-08-31",
       "summary": [
-        "Analista de precios y gestión de productos, responsable de la evaluación de precios y la incorporación de nuevos productos al catálogo. Control de entradas y salidas de mercadería, seguimiento y administración de stock. Atención al cliente, brindando soporte y resolución de consultas, con uso intensivo de herramientas digitales y sistemas de gestión."
+        "Análisis de precios y gestión de productos, incorporación y actualización de catálogo. Control de stock y movimientos de mercadería. Gestión de ventas y publicaciones en Mercado Libre. Manejo de FoxTienda y atención al cliente."
       ],
       "highlights": [
-        ""
+        "Herramientas: Excel, Power BI, Fox Tienda, Mercado Libre (Ventas)"
       ]
     },
     {
@@ -46,7 +46,7 @@
         "Desarrollo de soluciones web a medida sobre la plataforma Esker, utilizando SDK interna e integraciones con SAP. Soporte técnico y atención al cliente para usuarios de LATAM, Asia y Norteamérica, participando en análisis de requerimientos y resolución de incidencias."
       ],
       "highlights": [
-        ""
+        "Tecnologías/Herramientas: VSC, JavaScript, SQL, Excel, Software Esker, SAP, Odoo, Trello"
       ]
     },
     {
@@ -61,7 +61,7 @@
         "Soporte: Configuración de usuarios y permisos del sistema de gestión América, brindando soporte interno."
       ],
       "highlights": [
-        ""
+        "Herramientas/: Excel, Sistema de Gestión Software America, Power BI"
       ]
     },
     {
@@ -74,7 +74,7 @@
         "Asistencia gerencial, elaboración de informes de patentamientos diarios, conciliación de cuentas corrientes y registraciones contables. Desarrollo y mantenimiento de planillas Excel para control de objetivos comerciales y seguimiento de ventas por sucursal y facturistas."
       ],
       "highlights": [
-        ""
+        "Herramientas: Paquete office"
       ]
     }
   ],
@@ -96,9 +96,9 @@
       "url": "https://www.tiarc.com.ar/",
       "startDate": "2019-02-01",
       "endDate": "2019-08-31",
-      "summary": "Desarrollo de una app para el control y registro de todo el personal de la empresa. Tecnologías/herramientas: C#, .NET, stored procedures, SQL",
+      "summary": "Desarrollo de una app para el control y registro de todo el personal de la empresa. ",
       "highlights": [
-        ""
+        "Tecnologías/herramientas: C#, .NET, stored procedures, SQL"
       ]
     }
   ],
