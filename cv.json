@@ -71,10 +71,10 @@
       "startDate": "2008-04-01",
       "endDate": "2012-02-01",
       "summary": [
-        "Asistencia gerencial, elaboración de informes de patentamientos diarios, conciliación de cuentas corrientes y registraciones contables. Desarrollo y mantenimiento de planillas Excel para control de objetivos comerciales y seguimiento de ventas por sucursal y facturistas."
+        "Asistencia gerencial, elaboración de informes de patentamientos diarios, conciliación de cuentas corrientes y registraciones contables. Desarrollo y mantenimiento de planillas Excel para control de objetivos comerciales y seguimiento de ventas por sucursal y facturistas.","","","",""
       ],
       "highlights": [
-        "Herramientas: Paquete office"
+        "Herramientas: Paquete office, Sistema ERP Autologica, Reportes con SQL"
       ]
     }
   ],
@@ -184,8 +184,7 @@
         "Excel avanzado",
         "Sistemas de gestión",
         "SAP (integraciones)",
-        "Esker",
-        "Herramientas administrativas"
+        "Esker"
       ]
     },
     {
@@ -195,8 +194,7 @@
         "Soporte técnico",
         "Atención al cliente",
         "Resolución de incidencias",
-        "Soporte a usuarios",
-        "Comunicación con clientes"
+        "Soporte a usuarios"
       ]
     },
     {
@@ -222,7 +220,7 @@
         "SQL",
         "MongoDB",
         "Stored Procedures",
-        "Integraciones de sistemas"
+        "Integraciones"
       ]
     },
     {
